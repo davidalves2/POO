@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="spotifum.playlists.PlaylistTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2025-04-19T03:04:35.189Z" hostname="Guilhermes-Air.lan" time="0.006">
+  <properties/>
+  <testcase name="testRemoveMusicNull()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testCloneCreatesEquivalent()" classname="spotifum.playlists.PlaylistTest" time="0.001"/>
+  <testcase name="testAddMusicToIndex()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testCopyConstructor()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testParameterizedConstructor()" classname="spotifum.playlists.PlaylistTest" time="0.001"/>
+  <testcase name="testRemoveMusicValid()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testAddAlbum()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testAddMusic()" classname="spotifum.playlists.PlaylistTest" time="0.001"/>
+  <testcase name="testGetTotalDuration()" classname="spotifum.playlists.PlaylistTest" time="0.001"/>
+  <testcase name="testPlayCurrentEmpty()" classname="spotifum.playlists.PlaylistTest" time="0.001"/>
+  <testcase name="testPlayCurrentTrack()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testRemoveMusicInvalid()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <testcase name="testDefaultConstructor()" classname="spotifum.playlists.PlaylistTest" time="0.0"/>
+  <system-out><![CDATA[[app] music 'Hit 1' added successfully!
+[app] music 'Hit 2' added successfully!
+[app] empty playlist
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

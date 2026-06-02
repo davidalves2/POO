@@ -1,0 +1,12 @@
+*[app] music 'Track 1' added successfully!
+([app] music 'First' added successfully!
+)[app] music 'Second' added successfully!
+,[app] music 'To Remove' added successfully!
+)[app] music 'Song A' added successfully!
+*[app] music 'Track X' added successfully!
+)[app] music 'Song A' added successfully!
+%[app] Music 'Song A' already exists!
+$,[app] music 'To Remove' added successfully!
+17([app] music 'Hit 1' added successfully!
+17([app] music 'Hit 2' added successfully!
+1:[app] empty playlist

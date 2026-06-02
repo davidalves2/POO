@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="spotifum.musics.ArtistManagerTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2025-04-19T03:04:35.172Z" hostname="Guilhermes-Air.lan" time="0.007">
+  <properties/>
+  <testcase name="testInsertArtistAlreadyExists()" classname="spotifum.musics.ArtistManagerTest" time="0.001"/>
+  <testcase name="testAddMusicToArtist()" classname="spotifum.musics.ArtistManagerTest" time="0.001"/>
+  <testcase name="testUpdateArtist()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testGetArtistNotFound()" classname="spotifum.musics.ArtistManagerTest" time="0.001"/>
+  <testcase name="testAddMusicToNonexistentArtist()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testGetArtist()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testSearchMusics()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testInsertArtist()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testExistArtistWithEmail()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testUpdateNonexistentArtist()" classname="spotifum.musics.ArtistManagerTest" time="0.0"/>
+  <testcase name="testGetArtistsSongs()" classname="spotifum.musics.ArtistManagerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

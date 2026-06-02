@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="spotifum.musics.ArtistTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2025-04-19T03:04:35.179Z" hostname="Guilhermes-Air.lan" time="0.006">
+  <properties/>
+  <testcase name="testCopyConstructor()" classname="spotifum.musics.ArtistTest" time="0.001"/>
+  <testcase name="testUpdateAlbum()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testParameterizedConstructor()" classname="spotifum.musics.ArtistTest" time="0.001"/>
+  <testcase name="testRemoveAlbum()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testRemoveMusic()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testSettersAndGetters()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testAddAlbum()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testAddMusic()" classname="spotifum.musics.ArtistTest" time="0.001"/>
+  <testcase name="testRemoveNonexistentAlbum()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testRemoveNonexistentMusic()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testGetTracksEncapsulation()" classname="spotifum.musics.ArtistTest" time="0.001"/>
+  <testcase name="testGetAlbumsEncapsulation()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testRemoveMusicAlsoRemovesFromAlbums()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <testcase name="testDefaultConstructor()" classname="spotifum.musics.ArtistTest" time="0.0"/>
+  <system-out><![CDATA[[app] music 'To Remove' added successfully!
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

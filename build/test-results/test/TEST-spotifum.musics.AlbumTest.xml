@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="spotifum.musics.AlbumTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2025-04-19T03:04:35.156Z" hostname="Guilhermes-Air.lan" time="0.015">
+  <properties/>
+  <testcase name="testCopyConstructor()" classname="spotifum.musics.AlbumTest" time="0.009"/>
+  <testcase name="testAddMusicAtIndex()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <testcase name="testRemoveMusic()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <testcase name="testAddMusic()" classname="spotifum.musics.AlbumTest" time="0.001"/>
+  <testcase name="testGetMusicsEncapsulation()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <testcase name="testAddDuplicateMusic()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <testcase name="testRemoveNonExistentMusic()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <testcase name="testSetName()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <testcase name="testConstructor()" classname="spotifum.musics.AlbumTest" time="0.0"/>
+  <system-out><![CDATA[[app] music 'Track 1' added successfully!
+[app] music 'First' added successfully!
+[app] music 'Second' added successfully!
+[app] music 'To Remove' added successfully!
+[app] music 'Song A' added successfully!
+[app] music 'Track X' added successfully!
+[app] music 'Song A' added successfully!
+[app] Music 'Song A' already exists!
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
